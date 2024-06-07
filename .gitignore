@@ -118,7 +118,7 @@ out
 # Nuxt.js build / generate output
 
 .nuxt
-dist
+# dist
 
 # Gatsby files
 
@@ -176,4 +176,6 @@ dist
 
 meta.json
 
-lib
+types/
+package/
+lib/
