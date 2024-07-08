@@ -25,5 +25,5 @@
     "noPropertyAccessFromIndexSignature": false,
     "strictNullChecks": true,
   },
-  "exclude": ["./demo", "./packages", "./types", "./contracts", "./zephyr"]
+  "exclude": ["./demo", "./packages", "./types", "./contracts", "./zephyr", "./bun_tests"]
 }
