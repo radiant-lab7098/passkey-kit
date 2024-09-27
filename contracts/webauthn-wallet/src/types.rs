@@ -66,3 +66,7 @@ pub enum Signature {
     Ed25519(BytesN<64>),
     Secp256r1(Secp256r1Signature),
 }
+
+#[contracttype]
+#[derive(Clone, Debug, PartialEq)]
+pub struct Signatures(pub Map<SignerKey, Option<Signature>>);
